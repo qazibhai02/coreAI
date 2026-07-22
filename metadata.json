@@ -1,0 +1,6 @@
+{
+  "name": "OmniSupport 24/7 AI Customer Agent",
+  "description": "24/7 AI Customer Support & Product Navigation Agent powered by Gemini 3.6 Flash.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
